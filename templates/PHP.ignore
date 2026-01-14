@@ -1,0 +1,20 @@
+# Generic
+*~
+*.log
+*.DS_Store
+
+# Vendor
+/vendor/
+/composer.phar
+
+# PHPUnit
+/phpunit.xml
+/coverage/
+/test-reports/
+
+# Cache
+/.php_cs.cache
+/.phpunit.result.cache
+
+# AI Context Ignore: Lock files
+composer.lock
